@@ -1,61 +1,50 @@
-<div align="center">
+![Nihar Thatikonda, Applied AI and Software Developer](assets/banner.svg)
 
 # Nihar Thatikonda
 
-### Applied AI & Software Developer
+I build LLM applications, retrieval systems, intelligent agents and software that connects backend services to usable web and mobile interfaces.
 
-Python ? LLMs ? RAG ? AI Agents ? Full-Stack Engineering
+**B.Tech in Computer Science and Engineering** · Expected graduation 2027
 
-B.Tech Computer Science and Engineering | 2027
+[Portfolio](https://nihar-thatikonda.pages.dev) · [GitHub repositories](https://github.com/polymath91?tab=repositories)
 
-[Personal Portfolio](https://nihar-thatikonda.pages.dev)
-? [GitHub Projects](https://github.com/polymath91?tab=repositories)
+## Featured projects
 
-</div>
+### [HirePilot AI](https://github.com/polymath91/ai-recruitment-rag-platform)
 
----
+Local document retrieval, job matching and evidence grounded resume workflows built with FastAPI and Next.js.
 
-## About me
+### [Sera AI](https://github.com/polymath91/sera-conversational-ai-agent)
 
-I build software products combining applied artificial
-intelligence, backend engineering, automation and mobile
-application development.
+Conversational desktop agent with voice processing, model routing, retrieval and permission checks.
 
-My interests include retrieval-augmented generation,
-semantic search, conversational AI, developer tooling
-and reliable product architecture.
+### [Relay AI](https://github.com/polymath91/llm-orchestration-framework)
 
-I am open to internships and entry-level engineering
-opportunities.
+Python prototypes for source context, browser mediated LLM turns and developer workflow verification.
 
-## Engineering portfolio
+### [InCircle](https://github.com/polymath91/incircle-product-showcase)
 
-| Project | Focus |
-|---|---|
-| [InCircle](https://github.com/polymath91/incircle-product-showcase) | Incircle Product Showcase |
+Public showcase for a published Flutter Android app for hyperlocal news, reels and community content.
 
-## Technical capabilities
+### [EasyNotes](https://github.com/polymath91/offline-first-notes-app)
 
-| Engineering area | Technologies |
-|---|---|
-| Applied AI | LLM APIs, RAG, embeddings, semantic search, AI agents |
-| Backend | Python, FastAPI, REST APIs, SQLAlchemy |
-| Frontend | React, Next.js, TypeScript |
-| Mobile | Flutter, Dart, Riverpod |
-| Databases | PostgreSQL, Supabase, SQLite |
-| Cloud | Cloudflare R2, Workers, Firebase Auth, FCM |
-| Automation | Playwright, PowerShell, Git |
+Independent Flutter learning project for offline notes, SQLite, Android widgets and local lock flows.
 
-## Product engineering
+### [Lead Hunter](https://github.com/polymath91/automated-lead-discovery)
 
-- Published Android application development
-- AI-powered retrieval and agent workflows
-- Real-time voice and desktop automation prototypes
-- Full-stack application architecture
+Python and FastAPI business research pipeline with CSV enrichment and a review dashboard.
 
-## Connect
+## Engineering stack
 
-[Portfolio](https://nihar-thatikonda.pages.dev)
+| Area | Technologies |
+| --- | --- |
+| Applied AI | LLM APIs, retrieval-augmented generation, embeddings, semantic search, Ollama, Whisper |
+| Backend and data | Python, FastAPI, SQLAlchemy, SQLite, PostgreSQL, Supabase |
+| Web and mobile | React, Next.js, TypeScript, Three.js, Flutter, Dart, Riverpod |
+| Cloud and automation | Firebase, FCM, Cloudflare R2, Playwright, Git |
 
-Open to Applied AI, Python, Full Stack and Software
-Engineering opportunities.
+## Opportunities
+
+Open to internships and entry level engineering roles in Applied AI, Generative AI, Python, software development, backend, full stack and AI automation.
+
+[Explore the portfolio](https://nihar-thatikonda.pages.dev)
